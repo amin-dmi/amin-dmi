@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Amin DMI — Software Engineer, Flutter and .NET">
+<defs>
+<radialGradient id="bg" cx="82%" cy="47%" r="78%"><stop stop-color="#124b77"/><stop offset=".42" stop-color="#122442"/><stop offset="1" stop-color="#070e20"/></radialGradient>
+<linearGradient id="ice"><stop stop-color="#65f5ff"/><stop offset=".55" stop-color="#51baff"/><stop offset="1" stop-color="#af9fff"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#93ccff" opacity=".23"/></pattern>
+<style>
+text{font-family:Inter,'Segoe UI',Arial,sans-serif}.spin{transform-origin:958px 170px;animation:rotate 24s linear infinite}.mark{animation:float 5s ease-in-out infinite}.shine{animation:shine 6s ease infinite}
+@keyframes rotate{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes shine{50%{transform:translateX(304px)}}
+@media(prefers-reduced-motion:reduce){.spin,.mark,.shine{animation:none}}
+</style></defs>
+<rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+<rect x="614" width="560" height="340" fill="url(#grid)"/>
+<g fill="none" stroke="#70dfff"><circle cx="958" cy="170" r="202" opacity=".1"/><circle cx="958" cy="170" r="133" opacity=".29"/><circle cx="958" cy="170" r="114" opacity=".16"/>
+<g class="spin"><circle cx="958" cy="170" r="151" stroke-dasharray="65 36 2 15" opacity=".52"/><circle cx="1091" cy="170" r="6" fill="#70faff"/><circle cx="825" cy="170" r="4" fill="#b9afff"/></g></g>
+<g class="mark"><path fill="#56ddff" d="M878 174 976 76H1030L905 201Z"/><path fill="#1678da" d="M920 216 947 189 1029 271H975Z"/><path fill="#52cfff" d="M920 216 976 160H1030L947 243Z"/><path fill="#1757ae" d="M947 243 974 216 1001 243Z"/></g>
+<text x="72" y="78" font-size="20" letter-spacing="5" font-weight="600" fill="#7ce7ff">SOFTWARE ENGINEER</text>
+<text x="66" y="184" font-weight="800" font-size="106" letter-spacing="-4" fill="#f5faff">Amin <tspan fill="url(#ice)">DMI</tspan></text>
+<text x="72" y="243" font-size="30" font-weight="500" fill="#c4d9f6">Flutter  ·  Dart  ·  C#  ·  .NET</text>
+<path stroke="#293b57" stroke-width="3" d="M74 282H458"/><rect class="shine" x="74" y="280" width="80" height="4" rx="2" fill="url(#ice)"/>
+</svg>
